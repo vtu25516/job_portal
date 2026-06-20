@@ -1,0 +1,30 @@
+# VS Code Settings
+
+.vscode/
+
+# System Files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log Files
+
+*.log
+
+# Temporary Files
+
+*.tmp
+*.temp
+
+# Cache Files
+
+.cache/
+
+# Environment Files
+
+.env
+
+# OS Generated Files
+
+ehthumbs.db
